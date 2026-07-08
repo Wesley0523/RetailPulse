@@ -1,0 +1,64 @@
+order_id,customer_id,order_date,product_id,product_name,quantity,unit_price,status
+O10052,C1079,2026-05-31,P002,Mechanical Keyboard,5,79.99,completed
+O10022,C1099,2026-06-16,P002,Mechanical Keyboard,3,79.99,completed
+O10056,C1027,06/06/2026,P001,Wireless Mouse,3,$19.99,refunded
+O10015,,2026-06-20,P008,Monitor Arm,1,59.00,completed
+O10013,C1025,19-06-2026,P004,Laptop Stand,5,24.99,completed
+O10038,C1076,06/07/2026,P006,Noise Cancelling Headphones,2,129.99,cancelled
+O10005,C1062,06/20/2026,P002,Mechanical Keyboard,1,79.99,completed
+O10039,C1093,2026-06-01,P007,Desk Lamp,5,$22.30,refunded
+O10034,C1045,06/24/2026,P003,USB-C Hub,4,34.50,completed
+O10017,C1013,05/31/2026,P006,Noise Cancelling Headphones,4,$129.99,completed
+O10003,C1009,2026-05-30,P007,Desk Lamp,1,22.30,completed
+O10011,C1087,06-06-2026,P004,Laptop Stand,1,24.99,completed
+O10008,,2026-06-15,P001,Wireless Mouse,5,19.99,completed
+O10000,,06/12/2026,P007,Desk Lamp,1,22.30,pending
+O10021,C1074,11-06-2026,P005,Webcam HD,3,$45.00,pending
+O10030,C1060,06/27/2026,P002,Mechanical Keyboard,3,79.99,completed
+O10055,C1093,06/06/2026,P004,Laptop Stand,4,24.99,completed
+O10042,C1086,2026-06-15,P007,Desk Lamp,5,22.30,refunded
+O10051,C1090,29-05-2026,P002,Mechanical Keyboard,5,$79.99,completed
+O10019,C1041,25-06-2026,P002,Mechanical Keyboard,5,79.99,pending
+O10013,C1025,19-06-2026,P004,Laptop Stand,5,24.99,completed
+O10047,C1073,12-06-2026,P005,Webcam HD,1,$45.00,completed
+O10044,,2026-06-22,P005,Webcam HD,5,45.00,completed
+O10026,C1082,06/04/2026,P003,USB-C Hub,3,34.50,pending
+O10037,C1004,06/08/2026,P007,Desk Lamp,3,22.30,refunded
+O10040,C1087,16-06-2026,P007,Desk Lamp,3,22.30,cancelled
+O10031,,2026-06-01,P004,Laptop Stand,5,24.99,refunded
+O10027,C1077,2026-06-25,P006,Noise Cancelling Headphones,4,$129.99,completed
+O10028,C1050,08-06-2026,P007,Desk Lamp,4,22.30,completed
+O10058,,22-06-2026,P006,Noise Cancelling Headphones,1,$129.99,completed
+O10048,C1034,04-06-2026,P005,Webcam HD,3,45.00,completed
+O10004,C1097,2026-06-21,P007,Desk Lamp,2,$22.30,completed
+O10041,C1082,2026-06-15,P006,Noise Cancelling Headphones,2,129.99,pending
+O10046,C1044,2026-06-20,P005,Webcam HD,3,45.00,cancelled
+O10050,C1040,2026-05-30,P003,USB-C Hub,1,34.50,completed
+O10032,C1050,06/07/2026,P005,Webcam HD,1,45.00,cancelled
+O10036,,2026-05-29,P005,Webcam HD,3,45.00,completed
+O10024,C1069,2026-06-15,P006,Noise Cancelling Headphones,4,129.99,refunded
+O10010,,2026-05-30,P003,USB-C Hub,5,$34.50,refunded
+O10057,,06/21/2026,P004,Laptop Stand,5,$24.99,pending
+O10001,,08-06-2026,P003,USB-C Hub,1,$34.50,refunded
+O10016,C1045,06/01/2026,P003,USB-C Hub,2,$34.50,completed
+O10043,C1091,2026-06-11,P002,Mechanical Keyboard,3,79.99,refunded
+O10049,C1025,2026-06-27,P006,Noise Cancelling Headphones,4,129.99,completed
+O10035,C1077,27-06-2026,P004,Laptop Stand,4,24.99,pending
+O10053,C1082,06/01/2026,P005,Webcam HD,3,45.00,completed
+O10025,C1050,2026-06-05,P008,Monitor Arm,2,$59.00,completed
+O10033,C1069,06/11/2026,P007,Desk Lamp,4,22.30,cancelled
+O10045,C1029,05/29/2026,P002,Mechanical Keyboard,5,$79.99,completed
+O10018,C1030,06/22/2026,P007,Desk Lamp,1,22.30,completed
+O10023,,02-06-2026,P007,Desk Lamp,2,$22.30,cancelled
+O10012,,18-06-2026,P002,Mechanical Keyboard,2,79.99,completed
+O10009,C1038,06/03/2026,P002,Mechanical Keyboard,4,$79.99,pending
+O10020,C1044,2026-05-31,P007,Desk Lamp,4,22.30,completed
+O10029,C1023,05-06-2026,P001,Wireless Mouse,4,19.99,refunded
+O10021,C1074,11-06-2026,P005,Webcam HD,3,$45.00,pending
+O10043,C1091,2026-06-11,P002,Mechanical Keyboard,3,79.99,refunded
+O10002,C1042,06/04/2026,P003,USB-C Hub,5,34.50,completed
+O10007,C1014,2026-06-26,P004,Laptop Stand,1,24.99,pending
+O10006,C1022,30-05-2026,P004,Laptop Stand,3,$24.99,cancelled
+O10014,C1056,06/23/2026,P005,Webcam HD,3,45.00,pending
+O10054,C1087,2026-06-02,P007,Desk Lamp,5,$22.30,pending
+O10059,C1081,06/15/2026,P005,Webcam HD,2,45.00,completed
